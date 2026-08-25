@@ -1,0 +1,25 @@
+# Generated dependencies and artifacts
+artifacts/*
+!artifacts/debs/
+!artifacts/debs/ubuntu22.04-amd64/
+artifacts/debs/ubuntu22.04-amd64/*
+!artifacts/debs/ubuntu22.04-amd64/.gitkeep
+!artifacts/python-src/
+artifacts/python-src/*
+!artifacts/python-src/.gitkeep
+
+*.tar
+*.tar.gz
+*.tgz
+*.deb
+*.partial
+*.sha256
+
+# Logs and local state
+*.log
+.env
+.idea/
+.vscode/
+__pycache__/
+.DS_Store
+Thumbs.db

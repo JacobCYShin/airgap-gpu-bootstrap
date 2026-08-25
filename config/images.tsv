@@ -1,0 +1,7 @@
+# id	cuda_image	python_version	image_tag	tar_name	min_free_gib
+cuda12.1-py3.10	nvidia/cuda:12.1.1-cudnn8-devel-ubuntu22.04@sha256:cc55d151af1e8e083f3210af753a5cfbcbc5455421531eb0459887026bb4699f	3.10	airgap-builder:cuda12.1-py3.10	airgap-builder-cuda12.1-py3.10.tar	24
+cuda12.1-py3.11	nvidia/cuda:12.1.1-cudnn8-devel-ubuntu22.04@sha256:cc55d151af1e8e083f3210af753a5cfbcbc5455421531eb0459887026bb4699f	3.11	airgap-builder:cuda12.1-py3.11	airgap-builder-cuda12.1-py3.11.tar	24
+cuda12.4-py3.10	nvidia/cuda:12.4.1-cudnn-devel-ubuntu22.04@sha256:0a1cb6e7bd047a1067efe14efdf0276352d5ca643dfd77963dab1a4f05a003a4	3.10	airgap-builder:cuda12.4-py3.10	airgap-builder-cuda12.4-py3.10.tar	24
+cuda12.4-py3.11	nvidia/cuda:12.4.1-cudnn-devel-ubuntu22.04@sha256:0a1cb6e7bd047a1067efe14efdf0276352d5ca643dfd77963dab1a4f05a003a4	3.11	airgap-builder:cuda12.4-py3.11	airgap-builder-cuda12.4-py3.11.tar	24
+cuda12.8-py3.10	nvidia/cuda:12.8.1-cudnn-devel-ubuntu22.04@sha256:61f6c08f2b59036cb935e56d1e31a6b64e3ae2c7ddb86d33fa0b044c7917b719	3.10	airgap-builder:cuda12.8-py3.10	airgap-builder-cuda12.8-py3.10.tar	24
+cuda12.8-py3.11	nvidia/cuda:12.8.1-cudnn-devel-ubuntu22.04@sha256:61f6c08f2b59036cb935e56d1e31a6b64e3ae2c7ddb86d33fa0b044c7917b719	3.11	airgap-builder:cuda12.8-py3.11	airgap-builder-cuda12.8-py3.11.tar	24

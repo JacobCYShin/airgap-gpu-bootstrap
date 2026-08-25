@@ -1,0 +1,13 @@
+.git
+.github
+docs
+examples
+manifests
+tests
+README.md
+LICENSE
+artifacts/docker-images
+artifacts/logs
+*.tar
+*.tar.gz
+*.partial
